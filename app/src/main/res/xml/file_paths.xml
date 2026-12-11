@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="split_videos" path="split_videos/" />
+    <cache-path name="hd_status" path="hd_status/" />
+    <cache-path name="sound_stickers" path="sound_stickers/" />
+    <files-path name="saved_media" path="saved_media/" />
+    <files-path name="wa_toolkit_vault" path="wa_toolkit_vault/" />
+</paths>

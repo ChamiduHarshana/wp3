@@ -1,0 +1,19 @@
+{
+  "name": "wa-toolkit-baileys-bridge",
+  "version": "2.0.0",
+  "description": "Node.js Baileys pairing, WhatsApp Web companion & View-Once extraction bridge with Smart Error Handling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "pair": "node pair.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.9",
+    "express": "^4.21.0",
+    "mongoose": "^8.9.5",
+    "pino": "^9.5.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

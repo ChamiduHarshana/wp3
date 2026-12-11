@@ -1,0 +1,6 @@
+{
+  "name": "WA Toolkit",
+  "description": "Standalone personal WhatsApp utility companion with anti-delete message logger, SAF status saver, 30s video splitter, direct chat, auto-reply & reminders, text tools, and PIN/biometric lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

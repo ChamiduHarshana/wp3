@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WA Toolkit</string>
+    <string name="notification_listener_label">WA Toolkit Message Logger</string>
+    <string name="reminder_channel_name">Scheduled Message Reminders</string>
+    <string name="reminder_channel_desc">Alerts when a scheduled WhatsApp message reminder is due</string>
+</resources>
